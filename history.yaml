@@ -1,0 +1,52 @@
+schemaVersion: loj-history/v1alpha1
+record:
+  id: 19890217-law-5
+  label: 平成元年法律第五号
+sources:
+- id: src-kanpo-19890217
+  kind: promulgation
+  title: 官報 第31号 平成元年2月17日 2頁（官報情報検索サービスの印刷のスキャン。枚方市立中央図書館で2026年12月5日に印刷）
+  glyphPreservation: preserved
+  fixed: docs/sources/kanpo-19890217-2.jpg SHA-256 cd98ff1b7c9e208ba8eaf3e7b232ff6d3189323439083b5dc54fbadc46912ad4
+relations: []
+revisions:
+- id: ptxe3n4b
+  label: 制定
+  origin: enactment
+  effective:
+    state: derived
+    rule: 公布の日から
+    base:
+      state: date
+      value: '1989-02-17'
+      raw: 平成元年二月十七日
+      precision: day
+      evidence:
+      - source: src-kanpo-19890217
+        locator: 2頁 公布文の日付
+      verification:
+        state: confirmed
+    calc:
+      op: sameDay
+    value: '1989-02-17'
+    raw: この法律は、公布の日から施行する。
+    evidence:
+    - source: src-kanpo-19890217
+      locator: 2頁 附則
+    verification:
+      state: confirmed
+  applicability:
+    state: unsurveyed
+  text:
+    status: complete
+    sources:
+    - source: src-kanpo-19890217
+      locator: 2頁 法律第五号（題名から附則まで）
+    glyphCheck: unverified
+    glyphNotes: versions/ptxe3n4b/glyphs.yaml
+    correctionsSurveyed:
+      state: unsurveyed
+      reason: 官報情報検索サービスで本法の正誤を検索して見つからなかった（2026年12月5日、枚方市立中央図書館。利用者の報告）。検索の画面・記録を資料として保存していないので、surveyedとしない。
+  status: active
+coverage:
+  state: unconfirmed
